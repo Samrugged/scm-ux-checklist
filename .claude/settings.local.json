@@ -4,7 +4,10 @@
       "Bash(npm install)",
       "mcp__Claude_Preview__preview_start",
       "Bash(brew --version)",
-      "Bash(npm install --save-dev gh-pages)"
+      "Bash(npm install --save-dev gh-pages)",
+      "WebFetch(domain:uat-admin.jioscm.com)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "WebSearch"
     ]
   }
 }
